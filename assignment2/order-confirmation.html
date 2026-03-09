@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation - LUXE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="header-content">
+                <a class="logo">LUXE</a>
+                <nav class="desktop-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg></button>
+                    <a href="account.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+                    <a href="cart.html" class="icon-btn" style="position: relative;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg><span class="cart-badge">3</span></a>
+                    <button class="mobile-menu-btn" id="menuToggle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+                </div>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <div class="section section-gray">
+            <div class="confirmation-container">
+                <div class="confirmation-card">
+                    <!-- Success Icon -->
+                    <div class="confirmation-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                        </svg>
+                    </div>
+
+                    <!-- Main Message -->
+                    <h1 class="confirmation-title">Order Confirmed!</h1>
+                    <p class="confirmation-message">Thank you for your purchase. Your order has been successfully placed.</p>
+
+                    <!-- Order Details -->
+                    <div class="confirmation-details">
+                        <div class="detail-row">
+                            <div>
+                                <p class="detail-label">Order Number</p>
+                                <p class="detail-value">LUXE-KJ7M9X2L</p>
+                            </div>
+                            <div>
+                                <p class="detail-label">Order Date</p>
+                                <p class="detail-value">March 4, 2026</p>
+                            </div>
+                        </div>
+                        <div class="detail-row">
+                            <div>
+                                <p class="detail-label">Total Amount</p>
+                                <p class="detail-value">$919.60</p>
+                            </div>
+                            <div>
+                                <p class="detail-label">Payment Method</p>
+                                <p class="detail-value">Credit Card (****4567)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Info Cards -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-bottom: 2rem; text-align: left;">
+                        <div style="border: 1px solid var(--color-gray-200); border-radius: 0.5rem; padding: 1.5rem;">
+                            <div style="display: flex; gap: 0.75rem;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.25rem;"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+                                <div>
+                                    <h3 style="font-weight: 600; margin-bottom: 0.5rem;">Estimated Delivery</h3>
+                                    <p style="font-size: 0.875rem; color: var(--color-gray-600);">Your order will be delivered within 5-7 business days. You will receive tracking information via email.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="border: 1px solid var(--color-gray-200); border-radius: 0.5rem; padding: 1.5rem;">
+                            <div style="display: flex; gap: 0.75rem;">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink: 0; margin-top: 0.25rem;"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                                <div>
+                                    <h3 style="font-weight: 600; margin-bottom: 0.5rem;">Order Confirmation</h3>
+                                    <p style="font-size: 0.875rem; color: var(--color-gray-600);">A confirmation email with order details has been sent to your registered email address.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actions -->
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; justify-items: center;">
+                        <a href="account.html" class="btn btn-secondary" style="padding: 0.75rem 2rem;">View Order Status</a>
+                        <a href="shop.html" class="btn btn-outline" style="padding: 0.75rem 2rem;">Continue Shopping</a>
+                    </div>
+                </div>
+
+                <!-- Additional Info -->
+                <div style="margin-top: 2rem; text-align: center; font-size: 0.875rem; color: var(--color-gray-600);">
+                    <p>Need help? <a href="contact.html" style="color: var(--color-black); text-decoration: underline;">Contact our support team</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section"><h3>LUXE</h3><p>Your premium destination for luxury fashion and lifestyle products.</p></div>
+                <div class="footer-section"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Best Sellers</a></li><li><a href="shop.html">Sale</a></li></ul></div>
+                <div class="footer-section"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="account.html">My Account</a></li><li><a href="#">Shipping Info</a></li></ul></div>
+                <div class="footer-section"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+            </div>
+            <div class="footer-divider"><p>&copy; 2026 LUXE. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

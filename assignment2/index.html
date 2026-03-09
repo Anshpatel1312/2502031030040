@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Premium Fashion & Lifestyle</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="header-content">
+                <a  class="logo">LUXE</a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="desktop-nav">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                </nav>
+                
+                <!-- Right Icons -->
+                <div class="header-icons">
+                    <button class="icon-btn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                    <a href="account.html" class="icon-btn" aria-label="Account">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                        </svg>
+                    </a>
+                    <a href="cart.html" class="icon-btn" style="position: relative;" aria-label="Cart">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <circle cx="9" cy="21" r="1"></circle>
+                            <circle cx="20" cy="21" r="1"></circle>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                        </svg>
+                        <span class="cart-badge">3</span>
+                    </a>
+                    <button class="mobile-menu-btn" id="menuToggle" aria-label="Menu">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1770902971692-e4b9e3cf3933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBmYXNoaW9uJTIwY2xvdGhpbmclMjBzdG9yZXxlbnwxfHx8fDE3NzI1Mjc4NzF8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Hero" class="hero-image">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>New Collection 2026</h1>
+                    <p>Discover the latest trends in luxury fashion and lifestyle</p>
+                    <a href="shop.html" class="btn btn-primary">
+                        Shop Now
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section section-gray">
+            <div class="section-container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="16" y1="21" x2="16" y2="5"></line>
+                                <line x1="8" y1="21" x2="8" y2="9"></line>
+                                <path d="M12 21V1m4 6h4m-4 4h4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="stat-label">Free Shipping</h3>
+                        <p class="text-gray-600">On orders over $100</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="stat-label">Secure Payment</h3>
+                        <p class="text-gray-600">100% secure transactions</p>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 17"></polyline>
+                                <polyline points="17 6 23 6 23 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="stat-label">Best Quality</h3>
+                        <p class="text-gray-600">Premium products guaranteed</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="section section-white">
+            <div class="section-container">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <div>
+                        <h2 class="section-title">Featured Products</h2>
+                        <p class="section-subtitle">Check out our handpicked selection</p>
+                    </div>
+                    <a href="shop.html" class="btn btn-outline">View All →</a>
+                </div>
+
+                <div class="featured-grid">
+                    <div class="card">
+                        <a href="product-detail.html">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1648111145022-1af83031ade6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdHlsaXNoJTIwbWVucyUyMGphY2tldCUyMHByb2R1Y3R8ZW58MXx8fHwxNzcyNjI3NDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Premium Jacket">
+                        </div>
+                        <a href="product-detail.html" class="card-title">Premium Jacket</a>
+                        <p class="card-price">$299</p>
+                        </a>
+                    </div>
+
+                    <div class="card">
+                        <a href="product-detail.html">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1763987275895-72f645d0acbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3b21lbnMlMjBzdW1tZXIlMjBkcmVzcyUyMGVsZWdhbnR8ZW58MXx8fHwxNzcyNjI3NDQ2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Elegant Dress">
+                        </div>
+                        <a href="product-detail.html" class="card-title">Elegant Dress</a>
+                        <p class="card-price">$189</p>
+                        </a>
+                    </div>
+
+                    <div class="card">
+                        <a href="product-detail.html">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1763913087466-31b41652ff26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkZXNpZ25lciUyMHNuZWFrZXJzJTIwd2hpdGUlMjBiYWNrZ3JvdW5kfGVufDF8fHx8MTc3MjYyNzQ0Nnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Designer Sneakers">
+                        </div>
+                        <a href="product-detail.html" class="card-title">Designer Sneakers</a>
+                        <p class="card-price">$159</p>
+                        </a>
+                    </div>
+
+                    <div class="card">
+                        <a href="product-detail.html">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1670177257750-9b47927f68eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxsdXh1cnklMjB3YXRjaCUyMHByb2R1Y3QlMjBwaG90b2dyYXBoeXxlbnwxfHx8fDE3NzI2Mjc0NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Luxury Watch">
+                        </div>
+                        <a href="product-detail.html" class="card-title">Luxury Watch</a>
+                        <p class="card-price">$899</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner Section -->
+        <section class="section section-black">
+            <div class="section-container text-center">
+                <h2 class="section-title" style="color: white; margin-bottom: 1rem;">Winter Sale</h2>
+                <p style="font-size: 1.25rem; margin-bottom: 2rem; color: var(--color-gray-300);">Up to 50% off on selected items</p>
+                <a href="shop.html" class="btn btn-primary">
+                    Shop Sale
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>LUXE</h3>
+                    <p>Your premium destination for luxury fashion and lifestyle products.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">All Products</a></li>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Best Sellers</a></li>
+                        <li><a href="shop.html">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-divider">
+                <p>&copy; 2026 LUXE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('open');
+        });
+
+        // Close menu when clicking on links
+        document.querySelectorAll('.mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobileMenu').classList.remove('open');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - LUXE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="header-content">
+                <a  class="logo">LUXE</a>
+                <nav class="desktop-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg></button>
+                    <a href="account.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+                    <a href="cart.html" class="icon-btn active" style="position: relative;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg><span class="cart-badge">3</span></a>
+                    <button class="mobile-menu-btn" id="menuToggle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+                </div>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <div class="section section-gray">
+            <div class="section-container">
+                <h1 style="font-size: 1.875rem; font-weight: bold; margin-bottom: 2rem;">Shopping Cart</h1>
+
+                <div class="cart-layout">
+                    <!-- Cart Items -->
+                    <div class="cart-items">
+                        <!-- Item 1 -->
+                        <div class="cart-item">
+                            <div class="cart-item-image">
+                                <img src="https://images.unsplash.com/photo-1648111145022-1af83031ade6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=200" alt="Premium Jacket">
+                            </div>
+                            <div class="cart-item-details">
+                                <p class="cart-item-name">Premium Jacket</p>
+                                <p class="cart-item-size">Size: L</p>
+                                <p style="font-weight: 600;">$299</p>
+                            </div>
+                            <div class="cart-quantity">
+                                <button class="quantity-btn">−</button>
+                                <span style="width: 2rem; text-align: center; font-weight: 500;">1</span>
+                                <button class="quantity-btn">+</button>
+                            </div>
+                            <button class="icon-btn delete-btn" style="color: red;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                            </button>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="cart-item">
+                            <div class="cart-item-image">
+                                <img src="https://images.unsplash.com/photo-1763987275895-72f645d0acbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=200" alt="Elegant Dress">
+                            </div>
+                            <div class="cart-item-details">
+                                <p class="cart-item-name">Elegant Dress</p>
+                                <p class="cart-item-size">Size: M</p>
+                                <p style="font-weight: 600;">$189</p>
+                            </div>
+                            <div class="cart-quantity">
+                                <button class="quantity-btn">−</button>
+                                <span style="width: 2rem; text-align: center; font-weight: 500;">2</span>
+                                <button class="quantity-btn">+</button>
+                            </div>
+                            <button class="icon-btn delete-btn" style="color: red;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                            </button>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="cart-item">
+                            <div class="cart-item-image">
+                                <img src="https://images.unsplash.com/photo-1763913087466-31b41652ff26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=200" alt="Designer Sneakers">
+                            </div>
+                            <div class="cart-item-details">
+                                <p class="cart-item-name">Designer Sneakers</p>
+                                <p class="cart-item-size">Size: 10</p>
+                                <p style="font-weight: 600;">$159</p>
+                            </div>
+                            <div class="cart-quantity">
+                                <button class="quantity-btn">−</button>
+                                <span style="width: 2rem; text-align: center; font-weight: 500;">1</span>
+                                <button class="quantity-btn">+</button>
+                            </div>
+                            <button class="icon-btn delete-btn" style="color: red;">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Cart Summary -->
+                    <div class="cart-summary">
+                        <h2 style="font-size: 1.25rem; font-weight: 600; margin-bottom: 1.5rem;">Order Summary</h2>
+                        
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span>$836.00</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span>Free</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax (10%):</span>
+                            <span>$83.60</span>
+                        </div>
+                        
+                        <div class="summary-row total">
+                            <span>Total:</span>
+                            <span>$919.60</span>
+                        </div>
+
+                        <a href="checkout.html" class="btn btn-secondary" style="width: 100%; text-align: center; padding: 0.75rem; margin-top: 1.5rem; display: block;">
+                            Proceed to Checkout
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+            <div class="footer-section"><h3>LUXE</h3><p>Your premium destination for luxury fashion and lifestyle products.</p></div>
+            <div class="footer-section"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Best Sellers</a></li><li><a href="shop.html">Sale</a></li></ul></div>
+            <div class="footer-section"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="account.html">My Account</a></li><li><a href="#">Shipping Info</a></li></ul></div>
+            <div class="footer-section"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+            </div>
+            <div class="footer-divider"><p>&copy; 2026 LUXE. All rights reserved.</p></div>
+        </div>
+        </footer>
+
+        <script>
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        });
+
+        // Cart quantity and price update
+        document.querySelectorAll('.cart-item').forEach((item, index) => {
+            const prices = [299, 189, 159];
+            const quantitySpan = item.querySelector('.cart-quantity span');
+            const priceDisplay = item.querySelector('.cart-item-details p:last-of-type');
+            const buttons = item.querySelectorAll('.quantity-btn');
+
+            buttons[0].addEventListener('click', () => updateQuantity(-1, quantitySpan, priceDisplay, prices[index]));
+            buttons[1].addEventListener('click', () => updateQuantity(1, quantitySpan, priceDisplay, prices[index]));
+        });
+
+        function updateQuantity(change, quantitySpan, priceDisplay, basePrice) {
+            let qty = parseInt(quantitySpan.textContent);
+            qty = Math.max(1, qty + change);
+            quantitySpan.textContent = qty;
+            priceDisplay.textContent = '$' + (basePrice * qty).toFixed(2);
+            updateSummary();
+        }
+
+        function updateSummary() {
+            const items = document.querySelectorAll('.cart-item');
+            let subtotal = 0;
+            items.forEach(item => {
+            const price = parseFloat(item.querySelector('.cart-item-details p:last-of-type').textContent.replace('$', ''));
+            subtotal += price;
+            });
+            const tax = subtotal * 0.1;
+            const total = subtotal + tax;
+            document.querySelectorAll('.summary-row')[0].querySelector('span:last-of-type').textContent = '$' + subtotal.toFixed(2);
+            document.querySelectorAll('.summary-row')[2].querySelector('span:last-of-type').textContent = '$' + tax.toFixed(2);
+            document.querySelectorAll('.summary-row')[3].querySelector('span:last-of-type').textContent = '$' + total.toFixed(2);
+            updateCartBadge();
+        }
+
+        function updateCartBadge() {
+            const itemCount = document.querySelectorAll('.cart-item').length;
+            document.querySelector('.cart-badge').textContent = itemCount;
+        }
+
+        // Delete item functionality
+        document.querySelectorAll('.delete-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                this.closest('.cart-item').remove();
+                updateSummary();
+            });
+        });
+        </script>
+    </footer>
+
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

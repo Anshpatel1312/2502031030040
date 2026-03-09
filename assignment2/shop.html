@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - LUXE</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        @media (max-width: 1024px) {
+            .shop-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .shop-filters {
+                display: none;
+            }
+            .shop-products {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="header-content">
+                <a  class="logo">LUXE</a>
+                <nav class="desktop-nav">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html" class="active">Shop</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="faq.html">FAQ</a>
+                </nav>
+                <div class="header-icons">
+                    <button class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.35-4.35"></path></svg></button>
+                    <a href="account.html" class="icon-btn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+                    <a href="cart.html" class="icon-btn" style="position: relative;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg><span class="cart-badge">3</span></a>
+                    <button class="mobile-menu-btn" id="menuToggle"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+                </div>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Shop Header -->
+        <div class="shop-header">
+            <div class="section-container">
+                <h1 class="section-title">Shop</h1>
+                <p class="section-subtitle">Discover our full collection</p>
+            </div>
+        </div>
+
+        <!-- Shop Content -->
+        <div class="section section-gray">
+            <div class="section-container">
+                <div class="shop-layout">
+                    <!-- Filters Sidebar -->
+                    <aside class="shop-filters">
+                        <div class="filter-title">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg>
+                            Filters
+                        </div>
+
+                        <!-- Category Filter -->
+                        <div class="filter-section">
+                            <h3>Category</h3>
+                            <div class="filter-options">
+                                <label class="filter-label"><input type="radio" name="category" value="all" checked> All Products</label>
+                                <label class="filter-label"><input type="radio" name="category" value="clothing"> Clothing</label>
+                                <label class="filter-label"><input type="radio" name="category" value="footwear"> Footwear</label>
+                                <label class="filter-label"><input type="radio" name="category" value="accessories"> Accessories</label>
+                            </div>
+                        </div>
+
+                        <!-- Price Filter -->
+                        <div class="filter-section">
+                            <h3>Price Range</h3>
+                            <div class="filter-options">
+                                <label class="filter-label"><input type="radio" name="price" value="all" checked> All Prices</label>
+                                <label class="filter-label"><input type="radio" name="price" value="under100"> Under $100</label>
+                                <label class="filter-label"><input type="radio" name="price" value="100to300"> $100 - $300</label>
+                                <label class="filter-label"><input type="radio" name="price" value="over300"> Over $300</label>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Products Grid -->
+                    <div class="shop-products">
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1648111145022-1af83031ade6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Premium Jacket"></div>
+                            <p class="card-title">Premium Jacket</p>
+                            <p class="card-price">$299</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1763987275895-72f645d0acbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Elegant Dress"></div>
+                            <p class="card-title">Elegant Dress</p>
+                            <p class="card-price">$189</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1763913087466-31b41652ff26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Designer Sneakers"></div>
+                            <p class="card-title">Designer Sneakers</p>
+                            <p class="card-price">$159</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1670177257750-9b47927f68eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Luxury Watch"></div>
+                            <p class="card-title">Luxury Watch</p>
+                            <p class="card-price">$899</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1575295912464-fcfd1186d11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Leather Handbag"></div>
+                            <p class="card-title">Leather Handbag</p>
+                            <p class="card-price">$249</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1764333327297-0ebfd9fda541?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Stylish Sunglasses"></div>
+                            <p class="card-title">Stylish Sunglasses</p>
+                            <p class="card-price">$129</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1757933859417-105ad4a217b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Casual T-Shirt"></div>
+                            <p class="card-title">Casual T-Shirt</p>
+                            <p class="card-price">$49</p>
+                        </a>
+                        <a href="product-detail.html" class="card">
+                            <div class="card-image"><img src="https://images.unsplash.com/photo-1763913087466-31b41652ff26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Premium Boots"></div>
+                            <p class="card-title">Premium Boots</p>
+                            <p class="card-price">$279</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section"><h3>LUXE</h3><p>Your premium destination for luxury fashion and lifestyle products.</p></div>
+                <div class="footer-section"><h4>Shop</h4><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Best Sellers</a></li><li><a href="shop.html">Sale</a></li></ul></div>
+                <div class="footer-section"><h4>Support</h4><ul><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="account.html">My Account</a></li><li><a href="#">Shipping Info</a></li></ul></div>
+                <div class="footer-section"><h4>Company</h4><ul><li><a href="about.html">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+            </div>
+            <div class="footer-divider"><p>&copy; 2026 LUXE. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        });
+    </script>
+</body>
+</html>

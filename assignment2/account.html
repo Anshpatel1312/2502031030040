@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Account</title>
+<link rel="stylesheet" href="account.css">
+</head>
+
+<body>
+
+<header>
+<div class="header-container">
+<div class="header-content">
+
+<a href="#" class="logo">LUXE</a>
+
+<nav class="desktop-nav">
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</div>
+</div>
+</header>
+
+
+<section class="section">
+<div class="section-container">
+
+<h1 class="page-title">My Account</h1>
+
+<div class="account-layout">
+
+<!-- SIDEBAR -->
+
+<aside class="account-sidebar">
+
+<div class="profile-section">
+<div class="profile-avatar">👤</div>
+<h3>Ansh Patel</h3>
+<p>ans@gmail.com</p>
+</div>
+
+<button class="account-nav-btn active" onclick="showTab('orders')">My Orders</button>
+<button class="account-nav-btn" onclick="showTab('wishlist')">Wishlist</button>
+<button class="account-nav-btn" onclick="showTab('settings')">Account Settings</button>
+
+</aside>
+
+
+<!-- CONTENT -->
+
+<div class="account-content">
+
+<!-- ORDERS -->
+
+<div id="orders-tab" class="tab-content">
+
+<h2>My Orders</h2>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1648111145022-1af83031ade6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=200" alt="Premium Jacket">
+
+<div>
+<h3>Premium Jacket</h3>
+<p>Size: L</p>
+<p>March 1, 2026</p>
+<strong>$299</strong>
+</div>
+
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1763987275895-72f645d0acbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=200" alt="Elegant Dress">
+
+<div>
+<h3>Elegant Dress</h3>
+<p>Size: M</p>
+<p>February 20, 2026</p>
+<strong>$189</strong>
+</div>
+
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1763913087466-31b41652ff26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=200" alt="Designer Sneakers">
+
+<div>
+<h3>Designer Sneakers</h3>
+<p>Size: 10</p>
+<p>March 1, 2026</p>
+<strong>$299</strong>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- WISHLIST -->
+
+<div id="wishlist-tab" class="tab-content" style="display:none">
+
+<h2>Wishlist</h2>
+
+<div class="product-grid">
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1670177257750-9b47927f68eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Luxury Watch">
+<h3>Luxury Watch</h3>
+<strong>$899</strong>
+</div>
+
+<div class="product-card">
+<img src="https://images.unsplash.com/photo-1575295912464-fcfd1186d11d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=400" alt="Leather Handbag">
+<h3>Designer Sunglasses</h3>
+<strong>$299</strong>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- SETTINGS -->
+
+<div id="settings-tab" class="tab-content" style="display:none">
+
+<h2>Account Settings</h2>
+
+<form class="settings-form">
+
+<label>Name</label>
+<input type="text" placeholder="Your Name">
+
+<label>Email</label>
+<input type="email" placeholder="Your Email">
+                                        
+<label>Phone</label>
+<input type="tel" placeholder="+1 (555) 123-4567">
+
+<button class="btn">Save Changes</button>
+
+</form>
+
+</div>
+
+</div>
+</div>
+</div>
+</section>
+
+
+  <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>LUXE</h3>
+                    <p>Your premium destination for luxury fashion and lifestyle products.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="shop.html">All Products</a></li>
+                        <li><a href="shop.html">New Arrivals</a></li>
+                        <li><a href="shop.html">Best Sellers</a></li>
+                        <li><a href="shop.html">Sale</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="account.html">My Account</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-divider">
+                <p>&copy; 2026 LUXE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+<script>
+
+function showTab(tabName){
+
+document.querySelectorAll('.tab-content').forEach(tab=>{
+tab.style.display='none';
+});
+
+document.querySelectorAll('.account-nav-btn').forEach(btn=>{
+btn.classList.remove('active');
+});
+
+document.getElementById(tabName+'-tab').style.display='block';
+
+event.target.classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
